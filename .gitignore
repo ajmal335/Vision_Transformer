@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+data/
+
+# Trained models
+models/*.pth
+models/*.pt
+models/*.ckpt
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
